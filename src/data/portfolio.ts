@@ -26,10 +26,10 @@ export const navItems: NavItem[] = [
 
 export const profileLinks = {
   resume: "/resume.pdf",
-  github: "https://github.com/your-username",
-  linkedin: "https://linkedin.com/in/your-username",
-  telegram: "https://t.me/your-username",
-  email: "mailto:your-email@example.com",
+  phone: "tel:+998338882255",
+  email: "mailto:ravshanback@gmail.com",
+  instagram: "https://instagram.com/raavshanbeek",
+  telegram: "https://t.me/ravshanbekabdusattorov",
 };
 
 export const profilePhoto = {

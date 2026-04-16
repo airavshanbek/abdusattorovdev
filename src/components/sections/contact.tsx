@@ -1,13 +1,32 @@
 "use client";
 
-import { BriefcaseBusiness, GitBranch, Mail, Send } from "lucide-react";
+import { Mail, Phone, Send } from "lucide-react";
 import { profileLinks } from "@/data/portfolio";
 
+function InstagramIcon({ className }: { className?: string }) {
+  return (
+    <svg
+      viewBox="0 0 24 24"
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      className={className}
+      aria-hidden="true"
+    >
+      <rect x="3" y="3" width="18" height="18" rx="5" ry="5" />
+      <circle cx="12" cy="12" r="4" />
+      <circle cx="17.5" cy="6.5" r="1" />
+    </svg>
+  );
+}
+
 const socials = [
-  { name: "GitHub", href: profileLinks.github, icon: GitBranch },
-  { name: "LinkedIn", href: profileLinks.linkedin, icon: BriefcaseBusiness },
-  { name: "Telegram", href: profileLinks.telegram, icon: Send },
+  { name: "Phone", href: profileLinks.phone, icon: Phone },
   { name: "Email", href: profileLinks.email, icon: Mail },
+  { name: "Instagram", href: profileLinks.instagram, icon: InstagramIcon },
+  { name: "Telegram", href: profileLinks.telegram, icon: Send },
 ];
 
 export default function Contact() {
@@ -27,8 +46,8 @@ export default function Contact() {
               key={name}
               href={href}
               aria-label={name}
-              target={href.startsWith("mailto:") ? undefined : "_blank"}
-              rel={href.startsWith("mailto:") ? undefined : "noreferrer"}
+              target={href.startsWith("http") ? "_blank" : undefined}
+              rel={href.startsWith("http") ? "noreferrer" : undefined}
               className="rounded-xl border border-white/15 bg-white/5 p-3 text-zinc-200 transition hover:bg-white/10"
             >
               <Icon className="h-5 w-5" />
